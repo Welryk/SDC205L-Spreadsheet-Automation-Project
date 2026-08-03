@@ -5,17 +5,17 @@ Contains functions used to validate user input.
 """
 
 
-def get_menu_choice():
+def get_menu_choice(menu_options):
     """
-    Prompts the user until a valid menu option is entered.
+    Prompts the user for a menu choice and determines whether it is valid.
     """
 
-    while True:
+    # The next line retrieves the inputted option and stores it
+    # in the variable called menu_choice.
+    menu_choice = input("\nEnter your selection (1-3): ")
 
-        # The next line retrieves the inputted option and stores into the variable called menu_choice.
-        menu_choice = input("\nEnter your selection (1-3): ")
+    if menu_choice in menu_options:
+        return menu_choice
 
-        if menu_choice in ("1", "2", "3"):
-            return menu_choice
-
-        print("\nError: Invalid menu selection. Please enter 1, 2, or 3.")
+    print("\nError: Invalid choice selected.\n")
+    return None

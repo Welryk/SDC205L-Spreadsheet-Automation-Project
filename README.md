@@ -13,21 +13,59 @@ Student ID: ricsou2676
 
 ## Project Overview
 
-This repository contains the development of a spreadsheet automation application created throughout the SDC205L course. The project will be expanded each week as new Python concepts and data-handling techniques are introduced.
+This repository contains the development of a spreadsheet automation application created throughout the SDC205L course. The project is expanded each week as new Python concepts, control structures, data-handling techniques, file operations, and reporting features are introduced.
+
+The completed application will allow users to:
+
+- Input data
+- View current data
+- Generate reports
 
 ## Current Features
 
-- Application menu
-- Menu selection validation
-- Current date and time display
+- Boxed application menu
+- Menu options stored in a Python dictionary
+- Menu options displayed using a `for` loop
+- User selection validation against the available menu options
+- Error feedback for invalid menu selections
+- Descriptive feedback showing the selected option number and name
+- Formatted current time and date display
 - Modular Python file structure
 
 ## Project Files
 
-- `main.py` – Runs the application
-- `menu.py` – Displays the application menu
-- `validation.py` – Validates user menu input
+- `main.py` – Runs the application and controls the main program flow
+- `menu.py` – Stores and displays the application menu
+- `validation.py` – Validates the user’s menu selection
+- `.gitignore` – Prevents generated Python cache files from being tracked
+- `README.md` – Documents the project, features, and development progress
 
 ## Development Status
 
-Week 1 setup and application menu completed locally. Project files will be committed after the Week 1 submission is finalized.
+### Week 1
+
+- Created the initial spreadsheet automation menu.
+- Added a boxed layout for improved readability.
+- Added menu selection validation.
+- Added formatted date and time output.
+- Organized the application into separate Python modules.
+
+### Week 2
+
+- Stored the menu options in a Python dictionary.
+- Used a `for` loop to display the menu options.
+- Validated user input against the available dictionary keys.
+- Added error handling for invalid menu selections.
+- Added descriptive output showing the selected option number and option name.
+- Updated the output to display the selected option, time, and date in a user-friendly sentence.
+
+## Planned Development
+
+Future project updates will add:
+
+- Data input and numerical conversion functions
+- CSV file creation and storage
+- Current data display
+- Excel spreadsheet generation
+- Bar and line chart creation
+- Final report generation
