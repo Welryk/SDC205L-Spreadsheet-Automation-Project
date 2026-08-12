@@ -17,5 +17,7 @@ def get_menu_choice(menu_options):
     if menu_choice in menu_options:
         return menu_choice
 
-    print("\nError: Invalid choice selected.\n")
+    print()
+    print("Error: Invalid choice selected.")
+    print()
     return None

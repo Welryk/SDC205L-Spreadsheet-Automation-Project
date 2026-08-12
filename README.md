@@ -30,6 +30,10 @@ The completed application will allow users to:
 - Error feedback for invalid menu selections
 - Descriptive feedback showing the selected option number and name
 - Formatted current time and date display
+- Temperature data input
+- Fahrenheit to Celsius conversion
+- Multiple data entries using a `for` loop
+- Functions using arguments and return values
 - Modular Python file structure
 
 ## Project Files
@@ -59,11 +63,21 @@ The completed application will allow users to:
 - Added descriptive output showing the selected option number and option name.
 - Updated the output to display the selected option, time, and date in a user-friendly sentence.
 
+### Week 3
+
+- Added functionality to the Input Data menu option.
+- Added a function to collect multiple temperature entries from the user.
+- Used a `for` loop to process the requested number of entries.
+- Added date input for each temperature entry.
+- Added a conversion function that accepts Fahrenheit as an argument and returns Celsius.
+- Added Fahrenheit-to-Celsius calculations using the required conversion formula.
+- Added output showing the entered date, Fahrenheit temperature, converted Celsius temperature, and timestamp.
+- Continued using functions to keep the application modular and organized.
+
 ## Planned Development
 
 Future project updates will add:
 
-- Data input and numerical conversion functions
 - CSV file creation and storage
 - Current data display
 - Excel spreadsheet generation

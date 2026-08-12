@@ -14,7 +14,9 @@ MENU_OPTIONS = {
 def display_menu(student_id):
     """Displays the main application menu."""
 
-    print(f"\n{student_id} Spreadsheet Automation Menu\n")
+    print()
+    print(f"{student_id} Spreadsheet Automation Menu")
+    print()
     print("+--------------------------------------+")
     print("|          APPLICATION MENU            |")
     print("+--------------------------------------+")
