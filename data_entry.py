@@ -1,29 +1,24 @@
 """
 data_entry.py
 
-Contains functions used to collect temperature data
-and perform Fahrenheit-to-Celsius conversions.
+Contains functions used to collect temperature data,
+perform Fahrenheit-to-Celsius conversions, and save
+temperature records to the CSV file.
 """
 
 from datetime import datetime
 
+from file_operations import DATA_FILE, insertData
 
+
+# Converts a Fahrenheit temperature to Celsius and returns the converted value.
 def convertData(data):
-    """
-    Accepts a temperature in Fahrenheit as a numeric argument
-    and returns the converted temperature in Celsius.
-    """
-
     return (data - 32) * 5 / 9
 
 
+# Collects temperature data from the user and stores each entry in ZooData.csv.
 def getInput():
-    """
-    Collects temperature entries from the user and displays
-    the original and converted values.
-    """
 
-    # Validate the number of entries being entered.
     while True:
         try:
             entry_count = int(input("\nHow many entries are you inputting? "))
@@ -41,7 +36,6 @@ def getInput():
 
         print(f"\nEntry {entry + 1} of {entry_count}")
 
-        # Require a date before continuing.
         while True:
             input_date = input("Enter a date: ").strip()
 
@@ -50,7 +44,6 @@ def getInput():
 
             print("Date cannot be blank.")
 
-        # Validate the Fahrenheit temperature.
         while True:
             try:
                 temperature_f = int(
@@ -61,8 +54,11 @@ def getInput():
             except ValueError:
                 print("Please enter the temperature as a whole number.")
 
-        # convertData requires a numerical Fahrenheit value and returns the Celsius conversion.
+        # convertData takes the Fahrenheit value and returns the Celsius conversion.
         temperature_c = convertData(temperature_f)
 
-        print(f"\nThe following was saved at {datetime.now()}:")
-        print(f"{input_date}, {temperature_f}, {temperature_c:.2f}")
+        data = f"{input_date},{temperature_f},{temperature_c:.2f}"
+
+        if insertData(DATA_FILE, data):
+            print(f"\nThe following data was saved at {datetime.now()}:")
+            print(data)

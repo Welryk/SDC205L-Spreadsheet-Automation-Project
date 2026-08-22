@@ -1,8 +1,8 @@
 """
 main.py
 
-Week 3 Project
-Calculations and Return Values
+Week 4 Project
+Programmatically Generating CSV Files
 Spreadsheet Automation Menu
 Richard Southwell
 """
@@ -12,8 +12,10 @@ from datetime import datetime
 from menu import MENU_OPTIONS, display_menu
 from validation import get_menu_choice
 from data_entry import getInput
+from file_operations import DATA_FILE, viewData
 
 
+# Runs the application and routes the user's menu selection.
 def main():
 
     student_id = "ricsou2676"
@@ -41,6 +43,10 @@ def main():
 
         if menu_choice == "1":
             getInput()
+
+        elif menu_choice == "2":
+            viewData(DATA_FILE)
+
         else:
             print("\nError: The chosen functionality is not implemented yet.")
 

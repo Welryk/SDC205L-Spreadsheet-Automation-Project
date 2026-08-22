@@ -5,10 +5,8 @@ Contains functions used to validate user input.
 """
 
 
+# Prompts the user for a menu choice and determines whether it is valid.
 def get_menu_choice(menu_options):
-    """
-    Prompts the user for a menu choice and determines whether it is valid.
-    """
 
     # The next line retrieves the inputted option and stores it
     # in the variable called menu_choice.
