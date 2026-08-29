@@ -1,10 +1,10 @@
 """
 main.py
 
-Week 4 Project
-Programmatically Generating CSV Files
+Week 5 Project
+Graphing Dynamically Generated Data
 Spreadsheet Automation Menu
-Richard Southwell
+Richard Southwell3
 """
 
 from datetime import datetime
@@ -13,6 +13,7 @@ from menu import MENU_OPTIONS, display_menu
 from validation import get_menu_choice
 from data_entry import getInput
 from file_operations import DATA_FILE, viewData
+from reporting import generateReport
 
 
 # Runs the application and routes the user's menu selection.
@@ -47,8 +48,8 @@ def main():
         elif menu_choice == "2":
             viewData(DATA_FILE)
 
-        else:
-            print("\nError: The chosen functionality is not implemented yet.")
+        elif menu_choice == "3":
+            generateReport(DATA_FILE)
 
         print()
 
